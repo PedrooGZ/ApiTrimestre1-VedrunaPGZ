@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developers</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><div class="logo-badge">DV</div><div>Developers</div></div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">Inicio</a>
+      <a class="nav-link" href="../projects/">Proyectos</a>
+      <a class="nav-link" href="../technologies/">Tecnologias</a>
+      <a class="nav-link" href="../status/">Status</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Developers</h1>
+    <div class="grid" style="gap: 20px;">
+      <div class="card">
+        <div class="card-title">Listado y búsqueda</div>
+        <div class="flex" style="margin-top: 10px; gap: 8px;">
+          <input id="search-name" class="input" placeholder="Buscar por nombre" />
+          <button class="btn" id="btn-search">Buscar</button>
+          <button class="btn btn-secondary" id="btn-load">Todos</button>
+        </div>
+        <div id="list"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Crear / Editar</div>
+        <form id="form" class="form">
+          <input class="input" name="id" placeholder="ID (solo para editar)" />
+          <input class="input" name="name" placeholder="Nombre" required />
+          <input class="input" name="surname" placeholder="Apellidos" />
+          <input class="input" name="email" placeholder="Email" />
+          <input class="input" name="linUrl" placeholder="LinkedIn" />
+          <input class="input" name="gitUrl" placeholder="GitHub" />
+          <input class="input" name="projects" placeholder="Project IDs (coma, opcional)" />
+          <div class="flex" style="gap: 8px;">
+            <button class="btn" type="submit">Guardar</button>
+            <button class="btn btn-danger" type="button" id="btn-delete">Borrar por ID</button>
+          </div>
+        </form>
+        <div id="message" class="alert" style="display:none;"></div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

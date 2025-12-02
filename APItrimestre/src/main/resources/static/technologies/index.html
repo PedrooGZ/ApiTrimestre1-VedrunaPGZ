@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecnologias</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><div class="logo-badge">TC</div><div>Tecnologias</div></div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">Inicio</a>
+      <a class="nav-link" href="../projects/">Proyectos</a>
+      <a class="nav-link" href="../developers/">Developers</a>
+      <a class="nav-link" href="../status/">Status</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Tecnologias</h1>
+    <div class="grid" style="gap: 20px;">
+      <div class="card">
+        <div class="card-title">Listado y busqueda</div>
+        <div class="flex" style="margin-top: 10px; gap: 8px;">
+          <input id="search-name" class="input" placeholder="Buscar por nombre" />
+          <button class="btn" id="btn-search">Buscar</button>
+          <button class="btn btn-secondary" id="btn-load">Todos</button>
+        </div>
+        <div id="list"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Crear tecnologia</div>
+        <form id="form" class="form">
+          <input class="input" name="techName" placeholder="Nombre" required />
+          <input class="input" name="projects" placeholder="Project IDs (coma, opcional)" />
+          <div class="flex" style="gap: 8px;">
+            <button class="btn" type="submit">Crear</button>
+            <button class="btn btn-danger" type="button" id="btn-delete">Borrar por ID</button>
+            <input class="input" name="deleteId" placeholder="ID a borrar" style="max-width:140px;" />
+          </div>
+        </form>
+        <div id="message" class="alert" style="display:none;"></div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

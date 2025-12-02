@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><div class="logo-badge">PR</div><div>Proyectos</div></div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">Inicio</a>
+      <a class="nav-link" href="../developers/">Developers</a>
+      <a class="nav-link" href="../technologies/">Tecnologías</a>
+      <a class="nav-link" href="../status/">Status</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Proyectos</h1>
+    <div class="grid" style="gap: 20px;">
+      <div class="card">
+        <div class="card-title">Listado y búsqueda</div>
+        <div class="flex" style="margin-top: 10px; gap: 8px;">
+          <input id="search-word" class="input" placeholder="Buscar por palabra en nombre" />
+          <button class="btn" id="btn-search">Buscar</button>
+          <button class="btn btn-secondary" id="btn-load">Todos</button>
+        </div>
+        <div id="list"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Crear / Editar</div>
+        <form id="form" class="form">
+          <input class="input" name="id" placeholder="ID (solo para editar)" />
+          <input class="input" name="name" placeholder="Nombre" required />
+          <textarea class="input" name="description" placeholder="Descripción"></textarea>
+          <div class="flex" style="gap: 8px;">
+            <input class="input" name="startDate" type="date" placeholder="Fecha inicio" />
+            <input class="input" name="endDate" type="date" placeholder="Fecha fin" />
+          </div>
+          <input class="input" name="repUrl" placeholder="URL repo" />
+          <input class="input" name="demUrl" placeholder="URL demo" />
+          <input class="input" name="picture" placeholder="URL imagen" />
+          <input class="input" name="statusId" placeholder="Status ID" />
+          <input class="input" name="developers" placeholder="Developer IDs (coma, opcional)" />
+          <input class="input" name="technologies" placeholder="Technology IDs (coma, opcional)" />
+          <div class="flex" style="gap: 8px;">
+            <button class="btn" type="submit">Guardar</button>
+            <button class="btn btn-danger" type="button" id="btn-delete">Borrar por ID</button>
+          </div>
+        </form>
+        <div id="message" class="alert" style="display:none;"></div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

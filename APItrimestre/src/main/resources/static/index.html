@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <div class="logo-badge">API</div>
+      <div>Dashboard Multitabla</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="projects/">Proyectos</a>
+      <a class="nav-link" href="developers/">Developers</a>
+      <a class="nav-link" href="technologies/">Tecnologías</a>
+      <a class="nav-link" href="status/">Status</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>API Portfolio</h1>
+      <p>Panel ligero para probar los endpoints REST sin Postman. Usa fetch sobre tu API local en <code>http://localhost:8080/api/v1</code>.</p>
+      <div class="flex flex-wrap" style="margin-top: 10px; gap: 8px;">
+        <a class="btn" href="projects/">Ir a Proyectos</a>
+        <a class="btn" href="developers/">Ir a Developers</a>
+        <a class="btn" href="technologies/">Ir a Tecnologías</a>
+        <a class="btn" href="status/">Ir a Status</a>
+      </div>
+    </section>
+
+    <section style="margin-top: 24px;" class="grid cards">
+      <div class="card">
+        <div class="card-title"><span class="badge">CRUD</span>Proyectos</div>
+        <p>Listado, búsqueda por nombre, creación, edición y borrado de proyectos.</p>
+        <a class="btn btn-secondary" href="projects/">Abrir</a>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="badge">CRUD</span>Developers</div>
+        <p>Gestiona desarrolladores y su relación con proyectos.</p>
+        <a class="btn btn-secondary" href="developers/">Abrir</a>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="badge">CRUD</span>Tecnologías</div>
+        <p>Alta y eliminación de tecnologías usadas en proyectos.</p>
+        <a class="btn btn-secondary" href="technologies/">Abrir</a>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="badge">CRUD</span>Status</div>
+        <p>Categoriza proyectos por estado y prueba los endpoints.</p>
+        <a class="btn btn-secondary" href="status/">Abrir</a>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div>Sirve los archivos desde Spring Boot en <code>src/main/resources/static</code>. Arranca la app y abre <code>/</code>.</div>
+    </section>
+  </main>
+</body>
+</html>
