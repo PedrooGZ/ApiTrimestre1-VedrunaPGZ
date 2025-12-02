@@ -168,57 +168,7 @@ La logica principal esta en ProjectServiceImpl.
 
 🧭 Diagrama ER
 
- ┌───────────────────────────┐
- │          STATUS           │
- ├───────────────────────────┤
- │ status_id (PK)            │
- │ status_name               │
- └───────────────┬───────────┘
-                 │ 1:N
-                 │
-                 ▼
- ┌──────────────────────────────────────────────────┐
- │                    PROJECTS                      │
- ├──────────────────────────────────────────────────┤
- │ project_id (PK)                                  │
- │ project_name                                     │
- │ description                                      │
- │ start_date                                       │
- │ end_date                                         │
- │ repository_url                                   │
- │ demo_url                                         │
- │ picture                                          │
- │ status_status_id (FK → STATUS.status_id)         │
- └───────────────┬─────────────────────┬────────────┘
-                 │                     │
-              N:M                   N:M
-                 │                     │
-                 ▼                     ▼
-     ┌──────────────────────┐   ┌───────────────────────┐
-     │ DEVELOPERS_WORKED_   │   │ TECHNOLOGIES_USED_IN_ │
-     │     ON_PROJECTS      │   │       PROJECTS        │
-     ├──────────────────────┤   ├───────────────────────┤
-     │ developers_dev_id (FK)│  │ technologies_tech_id(FK)│
-     │ projects_project_id(FK)│ │ projects_project_id(FK) │
-     └───────────┬──────────┘   └──────────┬────────────┘
-                 │                         │
-                 │                         │
-                 │                         │
-        N:M      │                         │     N:M
-                 │                         │
-                 ▼                         ▼
-
-     ┌───────────────────────────┐      ┌────────────────────────┐
-     │        DEVELOPERS         │      │      TECHNOLOGIES      │
-     ├───────────────────────────┤      ├────────────────────────┤
-     │ dev_id (PK)               │      │ tech_id (PK)           │
-     │ dev_name                  │      │ tech_name              │
-     │ dev_surname               │      └────────────────────────┘
-     │ email                     │
-     │ linkedin_url              │
-     │ github_url                │
-     │ demo_url                  │
-     └───────────────────────────┘
+ <img width="1024" height="1024" alt="ChatGPT Image 2 dic 2025, 01_28_00" src="https://github.com/user-attachments/assets/1dc34be9-f3f5-48f9-a346-231caaa2d250" />
 
 
 ⚙ Configuracion y ejecucion
